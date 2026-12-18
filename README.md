@@ -20,9 +20,9 @@ Does participating in a 401(k) cause households to hold more financial assets, o
 
 ## What is in here
 
-- Replicates the main IV estimate (Task 1).
-- Weak-instrument check on the first stage (Task 2).
-- OLS vs IV comparison and omitted variable bias discussion (Task 3).
+- Replicates the main IV estimate (paper Task 1).
+- Weak-instrument check on the first stage (paper Task 2).
+- OLS vs IV comparison and omitted variable bias discussion (paper Task 3).
 - Extra robustness run in the notebook: IV with no controls (see the decisions section).
 
 ## Method
@@ -40,7 +40,7 @@ Edit these to reflect your own reasoning before you publish.
 
 - **2SLS, not instrumental quantile regression.** The original paper estimates effects across the wealth distribution. This project estimates the average effect for the course scope.
 - **Eligibility as the instrument.** Employer policy, not the household's own saving behavior, determines eligibility, which makes the exclusion restriction plausible but not testable. The paper flags that firms offering 401(k)s may differ in other ways.
-- **Robust standard errors throughout.** Asset data is heavily skewed (net_tfa skewness about 10.9 in the OLS residuals), so classical standard errors would be unreliable.
+- **Robust standard errors throughout.** Asset data is heavily skewed (OLS residual skewness is about 10.9), so classical standard errors would be unreliable.
 - **Kept the dollar outcome and negative values.** net_tfa and income include negatives and a long right tail; the analysis does not transform or trim them.
 - **Report the no-controls IV as a robustness check.** It lands at $27,763, far above the controlled $6,621, so the estimate is sensitive to the control set. Income is the likely driver: it correlates with both eligibility (0.30) and net_tfa (0.39) in this sample.
 
@@ -61,7 +61,7 @@ No automated tests and no deploy; this is a static analysis repo. Verification: 
 
 ## Authors
 
-Nisarg Brahmbhatt, Daniel Hermann, Fajar Malik (DePaul University, BUA 340). The paper's contribution statement is in [paper/bua340-term-paper.pdf](paper/bua340-term-paper.pdf).
+Nisarg Brahmbhatt, Daniel Herrmann, Fajar Malik (DePaul University, BUA 340). The paper's contribution statement is in [paper/bua340-term-paper.pdf](paper/bua340-term-paper.pdf).
 
 ## References
 
