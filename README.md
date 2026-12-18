@@ -2,7 +2,7 @@
 
 Does participating in a 401(k) cause households to hold more financial assets, or do savers just choose 401(k)s? This project answers that with two-stage least squares, using employer eligibility as the instrument. Replication and extension of Chernozhukov and Hansen (2004) for DePaul BUA 340.
 
-**Paper:** [paper/bua340-term-paper.pdf](paper/bua340-term-paper.pdf) · **Analysis:** [notebooks/401k-iv-analysis.ipynb](notebooks/401k-iv-analysis.ipynb)
+**Paper:** [paper/bua340-term-paper.pdf](paper/bua340-term-paper.pdf) (corrected; the [as-submitted version](paper/bua340-term-paper-as-submitted.pdf) and [errata](paper/ERRATA.md) are alongside) · **Analysis:** [notebooks/401k-iv-analysis.ipynb](notebooks/401k-iv-analysis.ipynb)
 
 ![OLS vs IV estimates of the effect of 401(k) participation](docs/estimates.png)
 
